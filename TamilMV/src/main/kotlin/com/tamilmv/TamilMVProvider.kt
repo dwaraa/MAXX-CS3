@@ -15,7 +15,7 @@ import java.net.URLEncoder
 
 class TamilMVProvider : MainAPI() {
     override var name = "1TamilMV"
-    override var mainUrl = "https://www.1tamilmv.insure"
+    override var mainUrl = "https://www.1tamilmv.fi"
     override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries, TvType.Torrent)
     override var lang = "ta"
     override val hasMainPage = true
